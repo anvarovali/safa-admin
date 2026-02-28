@@ -1,0 +1,9 @@
+.DS_Store
+.env
+.env.local
+.env.staging
+.env.production
+node_modules/
+dist/
+.vercel
+.env*.local
